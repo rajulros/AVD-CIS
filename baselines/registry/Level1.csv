@@ -1,0 +1,4 @@
+Hive,Key,Name,Type,Value,Action
+HKLM,HKLM\SOFTWARE\Policies\Microsoft\Windows\Explorer,NoAutoplay,REG_DWORD,1,Set
+HKLM,HKLM\SOFTWARE\Policies\Microsoft\Windows\GameDVR,AllowGameDVR,REG_DWORD,0,Set
+HKLM,HKLM\SOFTWARE\Policies\Microsoft\Windows\CurrentVersion\PushNotifications,NoToastApplicationNotificationOnLockScreen,REG_DWORD,1,Set

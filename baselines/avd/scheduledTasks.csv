@@ -1,0 +1,5 @@
+TaskPath,TaskName,Action
+\\Microsoft\\Windows\\Customer Experience Improvement Program,Consolidator,Disable
+\\Microsoft\\Windows\\Customer Experience Improvement Program,UsbCeip,Disable
+\\Microsoft\\Windows\\Application Experience,Microsoft Compatibility Appraiser,Disable
+\\Microsoft\\Windows\\Application Experience,ProgramDataUpdater,Disable

@@ -1,0 +1,5 @@
+PackagePattern,Action
+Microsoft.Xbox*,Remove
+Microsoft.SkypeApp*,Remove
+Microsoft.ZuneMusic*,Remove
+Microsoft.ZuneVideo*,Remove

@@ -1,0 +1,6 @@
+ServiceName,StartupType,Action
+TermService,Auto,Set
+UmRdpService,Manual,Set
+RDAgent,Auto,Set
+RdAgent,Auto,Set
+Spooler,Disabled,Set

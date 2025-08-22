@@ -1,0 +1,6 @@
+Hive,Key,Name,Type,Value,Action
+HKLM,HKLM\SOFTWARE\Policies\Microsoft\Windows\CloudContent,DisableWindowsConsumerFeatures,REG_DWORD,1,Set
+HKLM,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon,EnableFirstLogonAnimation,REG_DWORD,0,Set
+HKLM,HKLM\SOFTWARE\Policies\Microsoft\Windows\DeliveryOptimization,DODownloadMode,REG_DWORD,0,Set
+HKLM,HKLM\SOFTWARE\Policies\Microsoft\Windows\AppPrivacy,LetAppsRunInBackground,REG_DWORD,2,Set
+HKLM,HKLM\SOFTWARE\Policies\Microsoft\Windows\Windows Search,AllowCloudSearch,REG_DWORD,0,Set

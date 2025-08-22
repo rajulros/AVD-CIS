@@ -1,0 +1,16 @@
+; Placeholder INF for secedit. Fill with your licensed baseline.
+[Unicode]
+Unicode=yes
+
+[System Access]
+MinimumPasswordLength = 14
+PasswordComplexity = 1
+LockoutBadCount = 5
+ResetLockoutCount = 30
+
+[Privilege Rights]
+SeDenyRemoteInteractiveLogonRight = Guests
+
+[Version]
+signature = "$CHICAGO$"
+Revision = 1

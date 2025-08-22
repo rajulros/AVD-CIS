@@ -1,0 +1,5 @@
+Type,Value
+Path,C:\\Program Files\\FSLogix
+Extension,vhd
+Extension,vhdx
+Path,\\\\fileserver\\profileshare  ; TODO replace with your FSLogix SMB share

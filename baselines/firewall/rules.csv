@@ -1,0 +1,3 @@
+Name,Direction,Action,Protocol,LocalPort,RemotePort,Program,Service,Profile,RemoteAddress,Enabled
+Allow RDP,Inbound,Allow,TCP,3389,,,,Domain;Private,Any,True
+Block SMB Out,Outbound,Block,TCP,,445,,,,Any,True

@@ -1,0 +1,22 @@
+# Logs and backups
+logs/
+backups/
+*.log
+*.jsonl
+
+# Transcripts and exports
+*.wfw
+*.reg
+
+# Temp
+*.tmp
+*.temp
+~$*
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Python/Node accidental
+__pycache__/
+node_modules/
